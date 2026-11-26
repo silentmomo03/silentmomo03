@@ -67,6 +67,7 @@
 <div align="left">
   <h3>PUBLICATIONS</h3>
   <p>📝 Working hard on it. Coming soon!</p>
+	<p>IEEE TRANSACTIONS ON MULTIMEDIA. Under Reviewing</p>
 </div>
 
 ---
