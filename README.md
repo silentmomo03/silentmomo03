@@ -7,9 +7,9 @@ Xi'an Jiaotong-Liverpool University (XJTLU) · Suzhou, China
 
 ## About Me
 
-I study how to enlarge screen images at arbitrary scales while keeping small text legible and edges sharp. I use wavelets to separate the overall layout from fine details such as the thin strokes of a letter.
+With a background in electronic information engineering, I study how machines learn to perceive and interact with the physical world. My research interests span computer vision, deep learning, and embodied AI.
 
-I also build teleoperation tools to record two-handed robot tasks for imitation learning. I welcome collaborations in computer vision and embodied AI.
+I enjoy building open-source tools and welcome opportunities to collaborate on research.
 
 ## Research Interests
 
@@ -36,11 +36,11 @@ B.Eng. in Electronic Information Engineering
 
 A Meta Quest 3 interface for controlling both arms of a G01 robot. It records manipulation demonstrations and exports them as LeRobot v3.0 datasets.
 
-### [MPSK-](https://github.com/silentmomo03/MPSK-)
+### [mpsk-image-transmission](https://github.com/silentmomo03/mpsk-image-transmission)
 
 A PyQt5 simulator for transmitting images with BPSK, QPSK, and 8-PSK. It shows how noise and fading affect the reconstructed image, with constellation diagrams and bit error rate curves.
 
-### [License_Plate_Recognition](https://github.com/silentmomo03/License_Plate_Recognition)
+### [chinese-license-plate-recognition](https://github.com/silentmomo03/chinese-license-plate-recognition)
 
 A Chinese license plate recognition system that uses YOLO11n to locate plates and PaddleOCR to read their characters in images and video.
 
