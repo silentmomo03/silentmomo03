@@ -28,7 +28,7 @@ B.Eng. in Electronic Information Engineering
 ## Publications & Manuscripts
 
 **Wavelet-Guided Personalized Learning for Arbitrary-Scale Screen Content Image Super-Resolution**<br>
-**Mo Chen** et al. · Under review at *IEEE Transactions on Multimedia* (TMM) · CCF A · JCR Q1 · CAS Q1
+**Mo Chen** et al. · Under review
 
 ## Open Source Contributions
 
