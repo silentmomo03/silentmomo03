@@ -7,7 +7,9 @@ Xi'an Jiaotong-Liverpool University (XJTLU) · Suzhou, China
 
 ## About Me
 
-With a background in electronic information engineering, I study how machines learn to perceive and interact with the physical world. My research interests span computer vision, deep learning, and embodied AI.
+I am a Master's student at the University of Liverpool, supervised by Prof. Jimin Xiao. My current research interests lie in image super-resolution and reconstruction, Vision-Language-Action (VLA) learning, panorama registration, and point cloud segmentation.
+
+Before that, I received a BEng in Electronic Information Engineering from Yangtze University, where my thesis focused on retinal vessel segmentation methods.
 
 I enjoy building open-source tools and welcome opportunities to collaborate on research.
 
